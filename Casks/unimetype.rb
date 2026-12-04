@@ -1,6 +1,6 @@
 cask "unimetype" do
-  version "1.1.9"
-  sha256 "544ec3208c08a797d0410cd5f07714087018edf6e8d4e242f78db52f649deecf"
+  version "1.1.10"
+  sha256 "8bc4ccaf354d46c8c0f08d9736ad66377f0d67ebb551931aee6aad0aa14e0f38"
 
   url "https://downloads.unimetype.com/releases/macos-v#{version}/UnimeTypeMac.dmg"
   name "UnimeType"
