@@ -31,3 +31,7 @@ After installation, launch **UnimeTypeMac.app** from `/Applications` to enable t
   - [AI Keyboard Translator & Script Converter](https://unimetype.com/ai-keyboard-translator)
 - **Open-Weight Transliteration 2.0 Models (Apache-2.0, `0.8B` & `4B`)**: [https://huggingface.co/UnimeType](https://huggingface.co/UnimeType)
 - **Evaluation Benchmark & Methodology**: [How We Evaluate Transliteration Models](https://unimetype.com/blog/how-we-evaluate-transliteration-models)
+
+## License
+
+Licensed under the [MIT + No Claude License (MITNC-1.0)](LICENSE) (`LicenseRef-MITNC-1.0`) — MIT-style permissions for everyone except Anthropic, PBC.
